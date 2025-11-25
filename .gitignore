@@ -1,0 +1,22 @@
+# ======================
+# Rust
+# ======================
+# Semua folder target di mana pun (week1/target, week2/target, dst)
+target/
+**/*.rs.bk
+
+# ======================
+# JetBrains / IntelliJ / CLion / RustRover
+# ======================
+.idea/
+*.iml
+
+# ======================
+# VSCode
+# ======================
+.vscode/
+
+# ======================
+# macOS
+# ======================
+.DS_Store
